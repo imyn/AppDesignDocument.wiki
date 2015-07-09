@@ -38,7 +38,17 @@ Alarm
 <MVP Milestones>
 
 Week 1 July 9 ~ July 19
--Figure out the number of buttons I would need 
--Set a push notification
--Organize all the necessary view controllers. EST screens- 3
+-Figure out the number of buttons I need 
+-Organize all the necessary screens. EST #s- 3 ("Home", "Set a location", "Setting")
+
+Week 2 July 20 ~ July 27
+-Install a push notification
+-Input weather data
+
+Week 3 July 29 ~ Aug 7
+-Add additional feature (Setting)
+
+Week4 Aug 8 ~ Aug 14
+-Finish the app
+
 

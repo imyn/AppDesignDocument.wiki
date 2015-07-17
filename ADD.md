@@ -20,16 +20,19 @@ Screens: Estimated numbers of screen - 3
 There will be a button on the first screen. When a user clicks the button that says “Find my location”, the first screen will transition into a second screen. The second screen will have a search bar. By tapping the search bar, the user can search one’s location. (TBD: The search bar takes users to an existed weather website and make them search their location on that website or just return a location on my app.) ( Optionally,  the phone can identify the user's current location and use that as the zip code of where the likelihood of rain will be checked.) After the user set a current location, the third screen will pop up. On the third screen, the user will see a greeting message. The third screen will also contain “setting” option. (Reminder time duration, turn on/off notification, minimum probability of rain before alert is triggered etc.) Shouldn’t this screen come first? 
 
 
-View/View Controllers/Classes: TBD
+View/View Controllers/Classes: 
+
+Page View 
 
 Data Models: TBD
 
 
 <Experience> 
 
-Umbralert is super easy, simple and quick to use! Unlike traditional apps that require a user to access the app itself everytime they wish to use it, this app will quietly operate in the background. The app will spot a rainy day for users and send them a push notification that tell them to bring an umbrella on a daily basis. The users only need to spend five minutes of their time to set a current location at the beginning of use and then never have to touch it. 
+Umbralert is super easy, simple and quick to use! Unlike traditional apps that require a user to access the app itself every time they wish to use it, this app will quietly operate in the background. The app will spot a rainy day for users and send them a push notification that tell them to bring an umbrella on a daily basis. The users only need to spend five minutes of their time to set a current location at the beginning of use and then never have to touch it. 
 
 e.g. 
+Umbrella
 Reminder
 Weather
 Alarm
@@ -37,18 +40,25 @@ Alarm
 
 <MVP Milestones>
 
-Week 1 July 9 ~ July 19
--Figure out the number of buttons I need 
--Organize all the necessary screens. EST #s- 3 ("Home", "Set a location", "Setting")
+Week 5 July 16 ~ July 23
+Update MVP milstones
+Install "Current Location" function
+Implement Weather API
+Create a page: When a user opens the app, grab the user's location and display a location.
+Implement push notification function
 
-Week 2 July 20 ~ July 27
--Install a push notification
--Input weather data
+Week 6 July 24 ~ July 31
+Create the animation logo - use sketch
+Create introduction and tutorial page 
+Create user input page
 
-Week 3 July 29 ~ Aug 7
--Add additional feature (Setting)
+Week 7 Aug 2 ~ Aug 9
 
-Week4 Aug 8 ~ Aug 14
--Finish the app
+Week 8 Aug 10 ~ Aug 16
+
+
+
+
+
 
 

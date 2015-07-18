@@ -21,6 +21,21 @@ There will be a button on the first screen. When a user clicks the button that s
 
 
 View/View Controllers/Classes: 
+1. Tutorial/Introduction: Two screens of view controllers that use page view controller as a navigation. These screens will introduce and tell the users how the app works. - Page view controller
+->Needs two classes: Main View Controller that has a pageViewControllerDataSource delegate and a supporting view controller
+
+2.User's name (UI): A view controller that allows users to type in their name
+->Needs one class
+
+
+3.Location View Controller : A view controller for searching a user's current location
+->It has a CLLocationManagerDelegate
+->Don't need a view controller
+
+4. A Class for push notifications 
+->Don't need a view controller
+
+
 
 Page View 
 
@@ -55,7 +70,6 @@ Create user input page
 Week 7 Aug 2 ~ Aug 9
 
 Week 8 Aug 10 ~ Aug 16
-
 
 
 

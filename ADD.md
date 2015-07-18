@@ -16,15 +16,29 @@ Umbralert is especially good for people who don’t check the weather daily. Thi
  
 External Services: Weather API, GPS API, A weather website
 
-Screens: Estimated numbers of screen - 3
-There will be a button on the first screen. When a user clicks the button that says “Find my location”, the first screen will transition into a second screen. The second screen will have a search bar. By tapping the search bar, the user can search one’s location. (TBD: The search bar takes users to an existed weather website and make them search their location on that website or just return a location on my app.) ( Optionally,  the phone can identify the user's current location and use that as the zip code of where the likelihood of rain will be checked.) After the user set a current location, the third screen will pop up. On the third screen, the user will see a greeting message. The third screen will also contain “setting” option. (Reminder time duration, turn on/off notification, minimum probability of rain before alert is triggered etc.) Shouldn’t this screen come first? 
+Screens: Estimated numbers of screen - 7
+First screen: an exclamation shape button and a folded umbrella. A user will be informed to click an exclamation button
+Second screen: An opened umbrella
+Third screen: Introduction/tutorial -> uses pages view controller
+Fourth screen: A screen that has a label that asks a user's name. when the user try to type in their name, a keyboard will pops up.
+Fifth screen: A screen with a notification that asks: allow to use current location
+Sixth screen: A notification pops one more time to ask to allow notifications. When a user hit "yes", a screen with "Hello! User" message. This screen will also display the user's current location and the current weather.
+Seventh screen: "Setting” option. (Reminder time duration, turn on/off notification, minimum probability of rain before alert is triggered etc.) 
 
+*Search bar(TBD): By tapping the search bar, the user can search one’s location. A phone can identify the user's current location and use that as the zip code of where the likelihood of rain will be checked. 
 
 View/View Controllers/Classes: 
-1. Tutorial/Introduction: Two screens of view controllers that use page view controller as a navigation. These screens will introduce and tell the users how the app works. - Page view controller
+1.A view controller with a folded umbrella and an exclamation mark shape button
+->Class: TBD (either need a class for creating a transition between a first screen to a second screen. Or just only use main storyboard)
+
+2.A view controller with an opened umbrella with an exclamation mark
+->Don't need a class
+->Pure graphics
+
+3.Tutorial/Introduction: Two screens of view controllers that use page view controller as a navigation. These screens will introduce and tell the users how the app works. - Page view controller
 ->Needs two classes: Main View Controller that has a pageViewControllerDataSource delegate and a supporting view controller
 
-2.User's name (UI): A view controller that allows users to type in their name
+4.User's name (UI): A view controller that allows users to type in their name
 ->Needs one class
 
 
@@ -32,8 +46,12 @@ View/View Controllers/Classes:
 ->It has a CLLocationManagerDelegate
 ->Don't need a view controller
 
-4. A Class for push notifications 
+4.A Class for push notifications 
 ->Don't need a view controller
+
+5.A final view controller
+->Display Hello message with a user's name
+->Display a user's current location & current possibility of rain
 
 
 
@@ -57,7 +75,7 @@ Alarm
 
 Week 5 July 16 ~ July 23
 Update MVP milstones
-Install "Current Location" function
+Install "Current Location" function 
 Implement Weather API
 Create a page: When a user opens the app, grab the user's location and display a location.
 Implement push notification function
@@ -70,7 +88,6 @@ Create user input page
 Week 7 Aug 2 ~ Aug 9
 
 Week 8 Aug 10 ~ Aug 16
-
 
 
 

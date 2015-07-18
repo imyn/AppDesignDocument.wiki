@@ -74,7 +74,7 @@ Alarm
 <MVP Milestones>
 
 Week 5 July 16 ~ July 23
-Update MVP milstones
+
 Install "Current Location" function 
 Implement Weather API
 Create a page: When a user opens the app, grab the user's location and display a location.

@@ -79,11 +79,13 @@ Install "Current Location" function
 Implement Weather API
 Create a page: When a user opens the app, grab the user's location and display a location.
 Implement push notification function
+Add "Done" button at the end of the tutorial screen. 
 
 Week 6 July 24 ~ July 31
 Create the animation logo - use sketch
 Create introduction and tutorial page 
 Create user input page
+
 
 Week 7 Aug 2 ~ Aug 9
 

@@ -14,20 +14,19 @@ Umbralert is especially good for people who don’t check the weather daily. Thi
 
 <Technical>
  
-External Services: Weather API, GPS API, A weather website
-
-Screens: Estimated numbers of screen - 7
-First screen: an exclamation shape button and a folded umbrella. A user will be informed to click an exclamation button
-Second screen: An opened umbrella
-Third screen: Introduction/tutorial -> uses pages view controller
-Fourth screen: A screen that has a label that asks a user's name. when the user try to type in their name, a keyboard will pops up.
-Fifth screen: A screen with a notification that asks: allow to use current location
-Sixth screen: A notification pops one more time to ask to allow notifications. When a user hit "yes", a screen with "Hello! User" message. This screen will also display the user's current location and the current weather.
-Seventh screen: "Setting” option. (Reminder time duration, turn on/off notification, minimum probability of rain before alert is triggered etc.) 
-
-*Search bar(TBD): By tapping the search bar, the user can search one’s location. A phone can identify the user's current location and use that as the zip code of where the likelihood of rain will be checked. 
+External Services: Open Weather Map API, GPS API
 
 View/View Controllers/Classes: 
+
+* foldedUmbViewController
+* openUmbViewController
+* Tutorial/Introduction Page View Controller
+* PushNotification.swf
+* CurrentLocation.swf
+* weatherAPI.swf
+* weatherDisplay view controller
+*appDelegate.swf
+
 1.A view controller with a folded umbrella and an exclamation mark shape button
 ->Class: TBD (either need a class for creating a transition between a first screen to a second screen. Or just only use main storyboard)
 
@@ -54,10 +53,10 @@ View/View Controllers/Classes:
 ->Display a user's current location & current possibility of rain
 
 
+Data Models: 
 
-Page View 
 
-Data Models: TBD
+
 
 
 <Experience> 
@@ -75,22 +74,23 @@ Alarm
 
 Week 5 July 16 ~ July 23
 
-Install "Current Location" function 
-Implement Weather API
-Create a page: When a user opens the app, grab the user's location and display a location.
-Implement push notification function
-Add "Done" button at the end of the tutorial screen. 
+[]Install "Current Location" function 
+[]Display on the screen to see if it works
+[]Implement Weather API
+[]Create a page: When a user opens the app, grab the user's location and display a location.
+[]Implement push notification function
+[]Add "Done" button at the end of the tutorial screen. 
 
 Week 6 July 24 ~ July 31
-Create the animation logo - use sketch
-Create introduction and tutorial page 
-Create user input page
+[]Create the animation logo - use sketch
+[]Create introduction and tutorial page 
+[]Add "Done" button at the end of the tutorial screen. 
+[]Create user input page
 
 
 Week 7 Aug 2 ~ Aug 9
 
 Week 8 Aug 10 ~ Aug 16
-
 
 
 

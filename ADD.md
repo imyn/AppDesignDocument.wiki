@@ -74,17 +74,25 @@ Alarm
 
 Week 5 July 16 ~ July 23
 
-[]Install "Current Location" function 
-[]Display on the screen to see if it works
+[X]Install "Current Location" function 
+
+[]Display the userinfo on the screen to see if it works
+
 []Implement Weather API
-[]Create a page: When a user opens the app, grab the user's location and display a location.
+
+[x]Create a page: When a user opens the app, grab the user's location and display a location.
+
 []Implement push notification function
-[]Add "Done" button at the end of the tutorial screen. 
+
 
 Week 6 July 24 ~ July 31
+
 []Create the animation logo - use sketch
+
 []Create introduction and tutorial page 
+
 []Add "Done" button at the end of the tutorial screen. 
+
 []Create user input page
 
 

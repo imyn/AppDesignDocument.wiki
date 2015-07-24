@@ -76,7 +76,7 @@ Week 5 July 16 ~ July 23
 
 [X]Install "Current Location" function 
 
-[]Display the userinfo on the screen to see if it works
+[x]Display the userinfo on the screen to see if it works
 
 []Implement Weather API
 

@@ -78,20 +78,18 @@ Week 5 July 16 ~ July 23
 
 [x]Display the userinfo on the screen to see if it works
 
-[]Implement Weather API
+[x]Implement Weather API
 
 [x]Create a page: When a user opens the app, grab the user's location and display a location.
 
-[]Implement push notification function
+[x]Implement push notification function
 
 
 Week 6 July 24 ~ July 31
 
 []Create the animation logo - use sketch
 
-[]Create introduction and tutorial page 
-
-[]Add "Done" button at the end of the tutorial screen. 
+[] Make raindrop buttons to move
 
 []Create user input page
 
